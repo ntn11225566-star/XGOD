@@ -1748,6 +1748,23 @@ local t={
 "iNUh^IMRX^",
 "0\012\001\025\005\018\019",
 "\237\241\241\245\246\191\170\170\247\228\242\171\226\236\241\237\240\231\240\246\224\247\230\234\235\241\224\235\241\171\230\234\232\170\232\228\241\236\228\246\253\226\234\225\170\253\226\234\225\237\240\231\170\232\228\236\235\170\214\236\233\224\235\241\196\236\232\200\224\235\240\199\240\241\241\234\235\171\239\245\226",
+"\225\207\211\138\206\195\222\197\198\203\193\144\138",
+"\136\174\168\174\163\239\172\170\164\239\164\170\182\225\239\140\160\173\174\239\163\174\168\166\225",
+"\154\145\128\131\155\134\159\171\145\134\134\155\134",
+"U{g>j{l3|wpz>u{>VIWZ>r\127wp0",
+"+4*'\028.*0.\0347 +",
+"#\013\017H\013\016\024\001\026\013\012FH*\013\004\001H\010\009\026\029F",
+"\232\245\253\228\255\232\233",
+"\249\215\203\146\198\219\214\211\217\146\196\211\222\219\214\156",
+"\190\185\161\182\187\190\179",
+"$r.bidbj>jdx<$r'ivhe<$r",
+"mC_\006BODSRSNMGH\008\006uCR\006ACRACHP\014\015\008tGVqGTCmC_\006\027\006\001tq\011\008\008\008\001\006UCDCJSK\006C^CESRC\008",
+"\025*;\028*9.\000.2",
+"+\034\017\000'\017\002\021-P",
+"\231\226\184",
+"\200\205\151\220\219\214\214\216\219\217\209",
+"\240\180\186\166\241\187\190\171",
+"a}}yz3&&{hy~h{l$blpz'[LYEHJLV^F[BL[VZ\092KMFDH@G'~f{bl{z'ml\127",
 }
 for i=1,#t do
 local s,o,k=t[i],{},(i*37)%251+1
@@ -19198,6 +19215,138 @@ return chunk()
 ]==]
 
 local LOGO_PIXELS = [==[1f1f1f1f1e1e1c1c191515120d0c0d1919120c0f0c03070e0e100810181818151f1e1c1e1e1d1b1b1a15140d07060c1212140f0d03030c0b1008100b11170f131c1c19191a1e1d1b1a19120e07030905090b0c06030a0b04040809090e11131a1a1916120f0f141a1712120d0805000408040501030605041010090e13171b1c1a19150f0d0306160e0c12120a05050404080501010502080b0a1113171b17151c1a160d0703060f1212120e0b0802010101030002020409050b1117170d0f151e1c1a140f0a06070a0d0f0e0902000200010000000209030a12120f120f12191f1e1c1a150e0e0c06060603030301040600000000010303070c070d121515191c1d1c1b1a16110e0a06060100000203010100010503070d0d0d120c0c0f14191b1916141111110b0909040000040603030603060a0d0e0e120f0c070d15161a1c1b17130b0b0b09090402020509090a0703030c0b0c0c0a0a070c12161a1c1e1d1b1a17110b0a0504020202050400020200050504080f121515191a1c1e1e1e1d1d1818171008040202010106050505050a05060b0511120d0f191c1e1e1c1b1d1d181810080804040906070a07030307030c0d060a120c0c0f15191a1c1e1e1717131008101009090b0a071211121214161319171714121a1c19191c1e1f1f1a171708080b09090b0b0c0e14161617160f0c0d0d12151a1a1c1e1f1e1f1f1f18181008100e0a13131717171a17161514121212121519191a1c1e1e1f1f1f1f1d180810180e0c1717171b1a19151415161619191a1b1b1c1d1e1e1f1f1f1f1f]==]
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+do
+	local l3024 = game:GetService(__X[1743])
+	local l3043 = game:GetService(__X[1746])
+
+	local l3029 = __X[1764]
+	local l3036 = __X[1705]
+	local l3035 = l3036 .. __X[1763]
+
+	local function l3032()
+		local l3040 = nil
+		pcall(function()
+			l3040 = gethwid and gethwid() or nil
+		end)
+		if type(l3040) ~= __X[5] or #l3040 == 0 then
+			 
+			l3040 = __X[1762]
+			pcall(function()
+				if isfolder(__X[1705]) and isfile(l3035) then
+					local l3042, l3041 = pcall(readfile, l3035)
+					if l3042 and type(l3041) == __X[5] then
+						l3040 = l3041
+					end
+				end
+			end)
+			 
+			if l3040 == __X[1762] then
+				l3040 = __X[1761] .. l3024:GenerateGUID(false)
+			end
+		end
+		return l3040
+	end
+
+	local function l3021(l3039)
+		pcall(function()
+			game:GetService(__X[287]):SetCore(__X[286], {
+				[__X[282]] = __X[1705],
+				[__X[31]] = l3039,
+				[__X[283]] = 8,
+			})
+		end)
+		error(__X[1760] .. l3039, 0)
+	end
+
+	local function l3031()
+		local l3038, l3037 = pcall(function()
+			return isfile(l3035) and readfile(l3035) or nil
+		end)
+		if not l3038 or type(l3037) ~= __X[5] or #l3037 == 0 then
+			return nil
+		end
+		return l3037
+	end
+
+	local function l3018(l3034)
+		pcall(function()
+			if not isfolder(l3036) then
+				makefolder(l3036)
+			end
+			writefile(l3035, l3034)
+		end)
+	end
+
+	local function l3030()
+		 
+		 
+		local l3033 = nil
+		pcall(function()
+			l3033 = getgenv()[__X[1759]]
+		end)
+		return type(l3033) == __X[5] and #l3033 > 0 and l3033 or nil
+	end
+
+	local l3028 = l3032()
+	local l3017 = l3031() or l3030()
+
+	if not l3017 then
+		l3021(__X[1758])
+		return
+	end
+
+	local l3027 = (__X[1757]):format(l3029, l3017, l3024:UrlEncode(l3028))
+	local l3026, l3025 = pcall(function()
+		if request then
+			return request({ [__X[214]] = l3027, [__X[213]] = __X[212] })
+		end
+		if syn and syn.request then
+			return syn.request({ [__X[214]] = l3027, [__X[213]] = __X[212] })
+		end
+		return game:HttpGet(l3027)
+	end)
+
+	local l3023 = nil
+	if l3026 and l3025 then
+		if type(l3025) == __X[70] then
+			l3023 = l3025.Body or l3025.body
+		else
+			l3023 = l3025
+		end
+	end
+
+	local l3022 = nil
+	if type(l3023) == __X[5] then
+		pcall(function()
+			l3022 = l3024:JSONDecode(l3023)
+		end)
+	end
+
+	if not l3022 or not l3022.ok then
+		local l3019 = l3022 and l3022.reason or __X[1750]
+		local l3020 = {
+			[__X[1756]] = __X[1755],
+			[__X[1754]] = __X[1753],
+			[__X[1752]] = __X[1751],
+			[__X[1750]] = __X[1749],
+		}
+		l3021(l3020[l3019] or (__X[1748] .. tostring(l3019)))
+		return
+	end
+
+	l3018(l3017)
+end
+
 
 local l2761 = FLUENT_SOURCE
 local l343 = TELEPORT_BOOTSTRAP

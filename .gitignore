@@ -24,3 +24,5 @@ docs/
 examples/
 build.py
 tools/
+
+backend/config.json

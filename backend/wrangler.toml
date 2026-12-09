@@ -1,0 +1,7 @@
+name = "rapware-keys"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "KEYS"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"

@@ -1,6 +1,6 @@
-# XGOD Hub — open source
+# RapWare Hub — open source
 
-A readable, unpacked build of the **XGOD Hub** for the Roblox game
+A readable, unpacked build of the **RapWare Hub** for the Roblox game
 *EXTINCTION: Operation Z-Day*.
 
 The published script ships as ~2.4 MB of string-encrypted Lua. This repo is the
@@ -23,7 +23,7 @@ The build is a normal executor script. Drop `dist/xgod-hub.lua` into your
 executor's workspace:
 
 ```lua
-loadstring(readfile("xgod-hub.lua"), "XGODHub")()
+loadstring(readfile("xgod-hub.lua"), "RapWareHub")()
 ```
 
 or host it and `HttpGet` it. `examples/loader.lua` does both with a fallback.
