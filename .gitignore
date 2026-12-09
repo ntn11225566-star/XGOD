@@ -1,0 +1,26 @@
+# working files from the recovery process
+_loader.lua
+_decrypted.lua
+_decrypted_*.lua
+_original_raw.lua
+tools/_*.txt
+tools/_*.lua
+tools/_*.py
+
+# generated
+dist/_err.txt
+__pycache__/
+*.pyc
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+.build/
+
+src/
+docs/
+examples/
+build.py
+tools/
